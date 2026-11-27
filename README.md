@@ -1,4 +1,4 @@
-# Barrery-Monitoring-System-ANN-Models-for-Coarse-Datasetets
+# Battery-Monitoring-System-ANN-Models-for-Coarse-Datasetets
 three Artificial neural network models (MLP, LSTM, and NARX) for predicting SOC of Li-ion batteries 
 
 The models in this dataset are from the publication by Rae et al found here at https://doi.org/10.1016/j.jpowsour.2025.236929. use of this code should be appropriately cited. 
